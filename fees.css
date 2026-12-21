@@ -1,0 +1,563 @@
+
+/* =================================
+   STEP 1: BASIC SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8fd;
+    color: #172943;
+}
+
+.fees-container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    padding: 18px;
+    gap: 20px;
+}
+
+
+/* =================================
+   STEP 2: SIDEBAR
+================================= */
+
+.sidebar {
+    width: 24%;
+    min-width: 240px;
+    max-width: 280px;
+    background: #1051b5;
+    border-radius: 18px;
+    padding: 25px 14px;
+    color: white;
+    min-height: calc(100vh - 36px);
+}
+
+.portal-logo {
+    text-align: center;
+    padding-bottom: 25px;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+}
+
+.portal-logo svg {
+    width: 90px;
+    height: 75px;
+    fill: none;
+    stroke: white;
+    stroke-width: 2;
+}
+
+.portal-logo h2 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    letter-spacing: 2px;
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+.portal-logo p {
+    font-family: Georgia, serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+.sidebar-menu {
+    margin-top: 18px;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    color: white;
+    text-decoration: none;
+    padding: 12px 10px;
+    margin-bottom: 8px;
+    border-radius: 25px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.menu-item span {
+    font-size: 23px;
+    width: 20px;
+    text-align: center;
+}
+
+.menu-item:hover,
+.menu-item.active {
+    background: #073779;
+}
+
+
+/* =================================
+   STEP 3: MAIN CONTENT
+================================= */
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 5px 8px;
+}
+
+
+/* =================================
+   STEP 4: TOP BAR
+================================= */
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.search-box {
+    width: 310px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 13px;
+    border: 1.5px solid #1051b5;
+    border-radius: 13px;
+    background: white;
+}
+
+.search-box span {
+    font-size: 25px;
+    color: #1051b5;
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 13px;
+    color: #172943;
+}
+
+.top-icons {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.icon-button,
+.profile-icon {
+    border: none;
+    background: transparent;
+    color: #1051b5;
+    cursor: pointer;
+    font-size: 27px;
+}
+
+.profile-icon {
+    width: 42px;
+    height: 42px;
+    background: #1051b5;
+    color: white;
+    border-radius: 50%;
+}
+
+
+/* =================================
+   STEP 5: PAGE HEADING
+================================= */
+
+.page-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    height: 55px;
+    margin-bottom: 15px;
+    position: relative;
+    overflow: hidden;
+}
+
+.heading-icon {
+    width: 38px;
+    height: 38px;
+    background: #1051b5;
+    color: white;
+    border-radius: 8px;
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+    z-index: 1;
+}
+
+.page-heading h2 {
+    font-size: 20px;
+    color: #172943;
+}
+
+.page-heading p {
+    font-size: 12px;
+    color: #687b94;
+    margin-top: 3px;
+}
+
+.heading-image {
+    position: absolute;
+    right: 10px;
+    top: -35px;
+    width: 220px;
+    height: 110px;
+    opacity: 0.12;
+}
+
+.heading-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+/* =================================
+   STEP 6: COMMON CARD
+================================= */
+
+.card {
+    background: white;
+    border-radius: 13px;
+    box-shadow: 0 3px 12px rgba(20, 65, 120, 0.08);
+    overflow: hidden;
+}
+
+.top-cards {
+    display: grid;
+    grid-template-columns: 0.95fr 1.55fr;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.card-title {
+    height: 38px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #1051b5;
+    color: white;
+    padding: 0 12px;
+    font-size: 15px;
+    border-radius: 10px;
+}
+
+.card-title span {
+    font-size: 19px;
+}
+
+
+/* =================================
+   STEP 7: FEES DETAILS
+================================= */
+
+.fees-details {
+    padding-bottom: 12px;
+}
+
+.fees-details .card-title {
+    margin: 0 0 8px;
+}
+
+.detail-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 9px 12px;
+    border-bottom: 1px solid #edf1f7;
+    font-size: 12px;
+    gap: 8px;
+}
+
+.detail-row span {
+    color: #536781;
+}
+
+.detail-row b {
+    color: #1051b5;
+    font-weight: 600;
+}
+
+
+/* =================================
+   STEP 8: PAYMENT DETAILS
+================================= */
+
+.payment-details {
+    padding-bottom: 12px;
+}
+
+.payment-details .card-title {
+    margin-bottom: 12px;
+}
+
+.payment-boxes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;
+}
+
+.payment-item {
+    padding: 3px 10px 8px;
+    border-right: 1px solid #e8edf5;
+}
+
+.payment-item:last-child {
+    border-right: none;
+}
+
+.payment-icon {
+    width: 47px;
+    height: 47px;
+    background: #1051b5;
+    color: white;
+    font-size: 28px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    margin: 0 auto 8px;
+}
+
+.payment-item h4 {
+    font-size: 12px;
+    margin-bottom: 6px;
+    color: #273c58;
+}
+
+.payment-item strong {
+    font-size: 14px;
+}
+
+.paid {
+    color: #0ba66a;
+}
+
+.pending {
+    color: #e4a000;
+}
+
+.status {
+    display: block;
+    background: #c9f6e5;
+    color: #078b5b;
+    padding: 5px 10px;
+    border-radius: 15px;
+}
+
+
+/* =================================
+   STEP 9: TRANSACTION HISTORY
+================================= */
+
+.transaction-card {
+    padding: 13px;
+}
+
+.transaction-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.transaction-heading h3 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 17px;
+    color: #172943;
+}
+
+.refresh-icon {
+    font-size: 27px;
+    color: #1051b5;
+}
+
+.download-btn {
+    background: #1051b5;
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.download-btn:hover,
+.pay-btn:hover {
+    background: #073779;
+}
+
+.download-btn span {
+    font-size: 18px;
+    margin-right: 5px;
+}
+
+
+/* =================================
+   STEP 10: TABLE
+================================= */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+thead {
+    background: #1051b5;
+    color: white;
+}
+
+th {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 11px 8px;
+    text-align: center;
+    border: 1px solid #d8e4f5;
+}
+
+td {
+    padding: 13px 8px;
+    text-align: center;
+    font-size: 11px;
+    font-weight: 600;
+    border-bottom: 1px solid #e8edf5;
+}
+
+.success {
+    color: #078b5b;
+    background: #c9f6e5;
+    padding: 4px 12px;
+    border-radius: 15px;
+}
+
+.download-row {
+    border: none;
+    background: transparent;
+    color: #172943;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.download-row:hover {
+    color: #1051b5;
+}
+
+.no-results {
+    display: none;
+    text-align: center;
+    padding: 20px;
+    color: #687b94;
+    font-size: 13px;
+}
+
+
+/* =================================
+   STEP 11: PAY NOW BUTTON
+================================= */
+
+.bottom-action {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 15px;
+}
+
+.pay-btn {
+    background: #1051b5;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 9px 17px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.pay-btn span {
+    margin-left: 8px;
+}
+
+
+/* =================================
+   STEP 12: RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+
+    .fees-container {
+        padding: 10px;
+        gap: 12px;
+    }
+
+    .sidebar {
+        width: 220px;
+        min-width: 220px;
+    }
+
+    .top-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .fees-container {
+        display: block;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+        max-width: none;
+        margin-bottom: 15px;
+    }
+
+    .sidebar-menu {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .menu-item {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .main-content {
+        padding: 5px 0;
+    }
+
+    .search-box {
+        width: 70%;
+    }
+
+    .payment-boxes {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .payment-item {
+        border-right: none;
+        border-bottom: 1px solid #e8edf5;
+        padding-bottom: 15px;
+    }
+
+    .transaction-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Portal - My Profile</title>
+
+    <link rel="stylesheet" href="my-profile.css">
+</head>
+
+<body>
+
+<div class="profile-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="portal-logo">
+
+            <svg class="book-logo" viewBox="0 0 100 75">
+
+                <path d="M5 5 H38 Q50 5 50 18 V70 Q45 62 35 62 H5 Z"
+                fill="none" stroke="white" stroke-width="2"/>
+
+                <path d="M95 5 H62 Q50 5 50 18 V70 Q55 62 65 62 H95 Z"
+                fill="none" stroke="white" stroke-width="2"/>
+
+            </svg>
+
+            <h2>Student Portal</h2>
+
+            <p>Learn . Manage . Grow</p>
+
+        </div>
+
+
+        <!-- SIDEBAR MENU -->
+        <nav class="sidebar-menu">
+
+            <a href="dashboard.html" class="menu-item">
+
+                <svg viewBox="0 0 24 24">
+                    <path d="M3 10 L12 3 L21 10 V21 H3 Z"/>
+                    <path d="M9 21 V13 H15 V21"/>
+                </svg>
+
+                <span>Dashboard</span>
+
+            </a>
+
+
+            <a href="profile.html" class="menu-item active">
+
+                <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="7" r="4"/>
+                    <path d="M4 21 V19 C4 15 8 13 12 13 C16 13 20 15 20 19 V21"/>
+                </svg>
+
+                <span>My Profile</span>
+
+            </a>
+
+
+            <a href="fees.html" class="menu-item">
+
+                <svg viewBox="0 0 24 24">
+                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                    <path d="M2 9 H22"/>
+                </svg>
+
+                <span>Fees Management</span>
+
+            </a>
+
+
+            <a href="notifications.html" class="menu-item">
+
+                <svg viewBox="0 0 24 24">
+                    <path d="M18 8 A6 6 0 0 0 6 8 C6 17 3 17 3 19 H21 C21 17 18 17 18 8"/>
+                    <path d="M10 22 H14"/>
+                </svg>
+
+                <span>Notifications</span>
+
+            </a>
+
+
+            <a href="#" class="menu-item" id="logoutButton">
+
+                <svg viewBox="0 0 24 24">
+                    <path d="M10 17 L15 12 L10 7"/>
+                    <path d="M15 12 H3"/>
+                    <path d="M12 3 H20 V21 H12"/>
+                </svg>
+
+                <span>Log Out</span>
+
+            </a>
+
+        </nav>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+
+        <!-- TOP BAR -->
+        <header class="top-bar">
+
+            <div class="search-box">
+
+                <svg viewBox="0 0 24 24">
+                    <circle cx="10.5" cy="10.5" r="7"/>
+                    <path d="M16 16 L22 22"/>
+                </svg>
+
+                <input type="text" id="searchInput"
+                placeholder="Search here.......">
+
+            </div>
+
+
+            <div class="top-icons">
+
+                <button class="icon-button" id="notificationButton">
+
+                    <svg viewBox="0 0 24 24">
+                        <path d="M18 8 A6 6 0 0 0 6 8 C6 17 3 17 3 19 H21 C21 17 18 17 18 8"/>
+                        <path d="M10 22 H14"/>
+                    </svg>
+
+                </button>
+
+
+                <button class="profile-icon" id="topProfile">
+
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="12" cy="8" r="4"/>
+                        <path d="M4 21 C4 15 8 14 12 14 C16 14 20 15 20 21"/>
+                    </svg>
+
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- PROFILE HEADING -->
+        <section class="profile-heading">
+
+            <div class="heading-left">
+
+                <div class="heading-icon">
+
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="12" cy="7" r="4"/>
+                        <path d="M4 21 V19 C4 15 8 13 12 13 C16 13 20 15 20 19 V21"/>
+                    </svg>
+
+                </div>
+
+                <div>
+                    <h2>My Profile</h2>
+                    <p>View & manage your profile details</p>
+                </div>
+
+            </div>
+
+
+            <!-- EDUCATION IMAGE -->
+            <div class="education-image">
+
+                <img src="./images/education(t2)(blue).png"
+                alt="Education Illustration">
+
+            </div>
+
+        </section>
+
+
+        <!-- PROFILE CONTENT -->
+        <section class="profile-grid">
+
+
+            <!-- LEFT PROFILE SECTION -->
+            <div class="left-profile-section">
+
+
+                <!-- PROFILE PHOTO CARD -->
+                <div class="student-card">
+
+                    <div class="student-photo">
+
+                        <svg viewBox="0 0 100 100">
+
+                            <circle cx="50" cy="30" r="18"/>
+
+                            <path d="M15 95 V80 C15 55 32 48 50 48 C68 48 85 55 85 80 V95"/>
+
+                        </svg>
+
+                        <span class="camera-icon">📷</span>
+
+                    </div>
+
+
+                    <h2 id="studentName">ABC</h2>
+
+                    <p>Enroll No: <span id="studentEnroll">IT123456</span></p>
+
+
+                    <input type="file" id="photoInput"
+                    accept="image/*" hidden>
+
+
+                    <button class="update-photo" id="updatePhoto">
+
+                        <span>✎</span> Update Photo
+
+                    </button>
+
+                </div>
+
+
+                <!-- CHANGE PASSWORD CARD -->
+                <div class="password-card">
+
+                    <div class="password-heading">
+
+                        <svg viewBox="0 0 24 24">
+                            <rect x="3" y="10" width="18" height="12" rx="2"/>
+                            <path d="M7 10 V7 A5 5 0 0 1 17 7 V10"/>
+                        </svg>
+
+                        <div>
+
+                            <h3>Change Password</h3>
+
+                            <p>Keep Your Account Secure</p>
+
+                        </div>
+
+                    </div>
+
+
+                    <button class="change-password-btn"
+                    id="openPasswordPopup">
+
+                        <span>🔒 Change Password</span>
+
+                        <b>›</b>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT PROFILE SECTION -->
+            <div class="right-profile-section">
+
+
+                <!-- PERSONAL INFORMATION -->
+                <div class="information-card">
+
+                    <div class="section-heading">
+
+                        <div class="heading-title">
+
+                            <svg viewBox="0 0 24 24">
+                                <circle cx="12" cy="7" r="4"/>
+                                <path d="M4 21 V19 C4 15 8 13 12 13 C16 13 20 15 20 19 V21"/>
+                            </svg>
+
+                            <h2>Personal Information</h2>
+
+                        </div>
+
+
+                        <button class="edit-profile-btn"
+                        id="editProfileBtn">
+
+                            <span>✎</span> Edit Profile
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="information-list" id="personalInfo">
+
+
+                        <div class="info-row">
+
+                            <div class="info-icon">
+                                <span>♙</span>
+                            </div>
+
+                            <label>Name</label>
+
+                            <span class="colon">:</span>
+
+                            <input type="text" value="ABC"
+                            class="info-input" readonly>
+
+                        </div>
+
+
+                        <div class="info-row">
+
+                            <div class="info-icon">
+                                <span>✉</span>
+                            </div>
+
+                            <label>E-mail Id</label>
+
+                            <span class="colon">:</span>
+
+                            <input type="email"
+                            value="abc04@gmail.com"
+                            class="info-input" readonly>
+
+                        </div>
+
+
+                        <div class="info-row">
+
+                            <div class="info-icon">
+                                <span>☎</span>
+                            </div>
+
+                            <label>Contact NO.</label>
+
+                            <span class="colon">:</span>
+
+                            <input type="tel"
+                            value="1234567891"
+                            class="info-input" readonly>
+
+                        </div>
+
+
+                        <div class="info-row">
+
+                            <div class="info-icon">
+                                <span>▣</span>
+                            </div>
+
+                            <label>Course</label>
+
+                            <span class="colon">:</span>
+
+                            <input type="text"
+                            value="IT"
+                            class="info-input" readonly>
+
+                        </div>
+
+
+                        <div class="info-row">
+
+                            <div class="info-icon">
+                                <span>🎓</span>
+                            </div>
+
+                            <label>Semester</label>
+
+                            <span class="colon">:</span>
+
+                            <input type="text"
+                            value="8th"
+                            class="info-input" readonly>
+
+                        </div>
+
+                    </div>
+
+
+                    <button class="save-profile-btn"
+                    id="saveProfileBtn">
+
+                        Save Changes
+
+                    </button>
+
+                </div>
+
+
+                <!-- ACADEMIC INFORMATION -->
+                <div class="information-card academic-card">
+
+                    <div class="academic-heading">
+
+                        <svg viewBox="0 0 24 24">
+                            <path d="M2 9 L12 3 L22 9 L12 15 Z"/>
+                            <path d="M6 12 V18 Q12 23 18 18 V12"/>
+                            <path d="M22 9 V17"/>
+                        </svg>
+
+                        <h2>Academic Information</h2>
+
+                    </div>
+
+
+                    <div class="information-list">
+
+
+                        <div class="info-row">
+
+                            <div class="info-icon">
+                                <span>▣</span>
+                            </div>
+
+                            <label>Course</label>
+
+                            <span class="colon">:</span>
+
+                            <span class="academic-value">IT</span>
+
+                        </div>
+
+
+                        <div class="info-row">
+
+                            <div class="info-icon">
+                                <span>▤</span>
+                            </div>
+
+                            <label>Semester</label>
+
+                            <span class="colon">:</span>
+
+                            <span class="academic-value">8th</span>
+
+                        </div>
+
+
+                        <div class="info-row">
+
+                            <div class="info-icon">
+                                <span>☎</span>
+                            </div>
+
+                            <label>Enroll No.</label>
+
+                            <span class="colon">:</span>
+
+                            <span class="academic-value">IT123456</span>
+
+                        </div>
+
+
+                        <div class="info-row">
+
+                            <div class="info-icon">
+                                <span>🏫</span>
+                            </div>
+
+                            <label>Clg Name</label>
+
+                            <span class="colon">:</span>
+
+                            <span class="academic-value">XYZ</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- CHANGE PASSWORD POPUP -->
+<div class="popup-overlay" id="passwordPopup">
+
+    <div class="popup-box">
+
+        <h2>Change Password</h2>
+
+        <p>Update your account password</p>
+
+        <form id="passwordForm">
+
+            <input type="password"
+            id="oldPassword"
+            placeholder="Current Password"
+            required>
+
+            <input type="password"
+            id="newPassword"
+            placeholder="New Password"
+            required minlength="6">
+
+            <input type="password"
+            id="confirmPassword"
+            placeholder="Confirm New Password"
+            required minlength="6">
+
+            <div class="popup-buttons">
+
+                <button type="button"
+                id="closePasswordPopup">
+                    Cancel
+                </button>
+
+                <button type="submit">
+                    Update Password
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- LOGOUT POPUP -->
+<div class="popup-overlay" id="logoutPopup">
+
+    <div class="popup-box">
+
+        <h2>Logout Confirmation</h2>
+
+        <p>Are you sure you want to logout?</p>
+
+        <div class="popup-buttons">
+
+            <button id="cancelLogout">Cancel</button>
+
+            <button id="confirmLogout">Logout</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="profile.js"></script>
+
+</body>
+</html>

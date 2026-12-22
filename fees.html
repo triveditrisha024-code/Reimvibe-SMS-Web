@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal - Fees Management</title>
+    <link rel="stylesheet" href="fees.css">
+</head>
+
+<body>
+
+<div class="fees-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="portal-logo">
+            <svg viewBox="0 0 100 75">
+                <path d="M5 5 H38 Q50 5 50 18 V70 Q45 62 35 62 H5 Z"/>
+                <path d="M95 5 H62 Q50 5 50 18 V70 Q55 62 65 62 H95 Z"/>
+            </svg>
+
+            <h2>Student Portal</h2>
+            <p>Learn . Manage . Grow</p>
+        </div>
+
+        <nav class="sidebar-menu">
+
+            <a href="dashboard.html" class="menu-item">
+                <span>⌂</span> Dashboard
+            </a>
+
+            <a href="my-profile.html" class="menu-item">
+                <span>♙</span> My Profile
+            </a>
+
+            <a href="fees.html" class="menu-item active">
+                <span>▣</span> Fees Management
+            </a>
+
+            <a href="notification.html" class="menu-item">
+                <span>♧</span> Notifications
+            </a>
+
+            <a href="logout.html" class="menu-item">
+                <span>⇥</span> Log Out
+            </a>
+
+        </nav>
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOP BAR -->
+        <header class="top-bar">
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="text" id="searchInput"
+                       placeholder="Search here......">
+            </div>
+
+            <div class="top-icons">
+                <button class="icon-button" title="Notifications">♧</button>
+                <button class="profile-icon" title="Profile">♙</button>
+            </div>
+
+        </header>
+
+
+        <!-- PAGE HEADING -->
+        <section class="page-heading">
+
+            <div class="heading-icon">▣</div>
+
+            <div>
+                <h2>Fees Management</h2>
+                <p>View your fee details & payment history</p>
+            </div>
+
+            <div class="heading-image">
+                <img src="./images/education(t3)(1).png"
+                     alt="Education Illustration">
+            </div>
+
+        </section>
+
+
+        <!-- TOP CARDS -->
+        <section class="top-cards">
+
+            <!-- FEES DETAILS -->
+            <div class="fees-details card">
+
+                <h3 class="card-title">
+                    <span>▤</span> Fees Details
+                </h3>
+
+                <div class="detail-row">
+                    <span>Academic Details</span>
+                    <b>2026-2027</b>
+                </div>
+
+                <div class="detail-row">
+                    <span>Semester</span>
+                    <b>8th</b>
+                </div>
+
+                <div class="detail-row">
+                    <span>Total Fees</span>
+                    <b>₹50,000</b>
+                </div>
+
+                <div class="detail-row">
+                    <span>Due Date</span>
+                    <b>30 Nov 2026</b>
+                </div>
+
+            </div>
+
+
+            <!-- PAYMENT DETAILS -->
+            <div class="payment-details card">
+
+                <h3 class="card-title">
+                    <span>▣</span> Payment Details
+                </h3>
+
+                <div class="payment-boxes">
+
+                    <div class="payment-item">
+                        <div class="payment-icon">✓</div>
+                        <h4>Paid Amount</h4>
+                        <strong class="paid">₹35,000</strong>
+                    </div>
+
+                    <div class="payment-item">
+                        <div class="payment-icon">◷</div>
+                        <h4>Pending Amount</h4>
+                        <strong class="pending">₹15,000</strong>
+                    </div>
+
+                    <div class="payment-item status-item">
+                        <div class="payment-icon">✓</div>
+                        <h4>Payment Status</h4>
+                        <strong class="status">Paid</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TRANSACTION HISTORY -->
+        <section class="transaction-card card">
+
+            <div class="transaction-heading">
+
+                <h3>
+                    <span class="refresh-icon">⟳</span>
+                    Transaction History
+                </h3>
+
+                <button class="download-btn" id="downloadReceipt">
+                    <span>⇩</span> Download Receipt
+                </button>
+
+            </div>
+
+
+            <div class="table-wrapper">
+
+                <table id="transactionTable">
+
+                    <thead>
+                        <tr>
+                            <th>Payment Date</th>
+                            <th>Transaction ID</th>
+                            <th>Amount</th>
+                            <th>Payment Mode</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>15 Sep 2025</td>
+                            <td>TXN12345678</td>
+                            <td>₹35,000</td>
+                            <td>UPI</td>
+                            <td><span class="success">Success</span></td>
+                            <td>
+                                <button class="download-row"
+                                    onclick="downloadRowReceipt('TXN12345678','15 Sep 2025','₹35,000','UPI')">
+                                    ⇩
+                                </button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>10 Aug 2025</td>
+                            <td>TXN87654321</td>
+                            <td>₹10,000</td>
+                            <td>Card</td>
+                            <td><span class="success">Success</span></td>
+                            <td>
+                                <button class="download-row"
+                                    onclick="downloadRowReceipt('TXN87654321','10 Aug 2025','₹10,000','Card')">
+                                    ⇩
+                                </button>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+                <p class="no-results" id="noResults">
+                    No transactions found.
+                </p>
+
+            </div>
+
+
+            <div class="bottom-action">
+                <button class="pay-btn" id="payNow">
+                    ▣ Pay Now <span>➜</span>
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script>
+    // SEARCH TRANSACTIONS
+    const searchInput = document.getElementById("searchInput");
+    const rows = document.querySelectorAll("#transactionTable tbody tr");
+    const noResults = document.getElementById("noResults");
+
+    searchInput.addEventListener("input", function () {
+        let found = 0;
+        const searchValue = this.value.toLowerCase();
+
+        rows.forEach(function (row) {
+            const match = row.innerText.toLowerCase().includes(searchValue);
+            row.style.display = match ? "" : "none";
+            if (match) found++;
+        });
+
+        noResults.style.display = found === 0 ? "block" : "none";
+    });
+
+
+    // DOWNLOAD SINGLE RECEIPT
+    function downloadRowReceipt(id, date, amount, mode) {
+        const receipt = `STUDENT PORTAL - PAYMENT RECEIPT
+
+Transaction ID: ${id}
+Payment Date: ${date}
+Amount: ${amount}
+Payment Mode: ${mode}
+Status: Success
+
+Thank you for your payment.`;
+
+        const blob = new Blob([receipt], { type: "text/plain" });
+        const link = document.createElement("a");
+        link.href = URL.createObjectURL(blob);
+        link.download = id + "-receipt.txt";
+        link.click();
+        URL.revokeObjectURL(link.href);
+    }
+
+
+    // DOWNLOAD ALL RECEIPTS
+    document.getElementById("downloadReceipt").addEventListener("click", function () {
+        downloadRowReceipt(
+            "TXN12345678",
+            "15 Sep 2025",
+            "₹35,000",
+            "UPI"
+        );
+    });
+
+
+    // PAY NOW DEMO
+    document.getElementById("payNow").addEventListener("click", function () {
+        alert("Payment Gateway will be connected here.");
+    });
+</script>
+
+</body>
+</html>

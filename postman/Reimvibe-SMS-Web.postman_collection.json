@@ -1,0 +1,41 @@
+{
+  "info": {
+    "_postman_id": "7669eaa8-dec3-47b7-8119-2a7a1685913e",
+    "name": "Reimvibe-SMS-Web",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "61030122",
+    "_collection_link": "https://go.postman.co/collection/61030122-7669eaa8-dec3-47b7-8119-2a7a1685913e?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Student Login API",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"email\": \"your_email@example.com\",\r\n  \"password\": \"your_password\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost/Reimvibe-SMS-Web/backend/api/login.php",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "path": [
+            "Reimvibe-SMS-Web",
+            "backend",
+            "api",
+            "login.php"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
